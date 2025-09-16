@@ -1,0 +1,92 @@
+/*Styles*/
+
+body {
+       background: url('https://reclaimthenet.org/wp-content/uploads/2020/01/restaurant-1-2048x1294.jpg') no-repeat center center fixed;
+       background-size: cover;
+       height: 100vh;
+      }
+
+.h2Class
+{
+	text-align: center;
+	padding-top: 10px;
+}
+
+.form-group
+{
+	padding-top: 5px;
+	font-family: Arial, sans-serif;
+	font-size: 20px;
+
+}
+
+.container {
+			border-radius:50px;
+			width: 570px;
+			margin-top: 20px;
+			background-color: rgba(0, 0, 0, 0.7);
+            padding-top: 20px;
+            text-align: left;
+            color: #fff;
+            padding-bottom: 20px;
+        }
+
+
+.navbar
+{
+	background-color: transparent;
+}
+
+
+.bname
+{
+	font-family: 'Arial', serif;
+	font-size: 50px;
+	margin-left: 20px;
+	color: #ffffff;
+  	text-shadow: 2px 2px 4px #000000;
+}
+
+.menu
+{
+	font-size: 30px;
+	font-weight: bolder;
+	color: #ffffff;
+}
+
+.menu:hover,.bname:hover
+{
+	color: red;
+}
+
+.btn
+{
+	margin-bottom: 5px;
+	padding-bottom: 5px;
+	font-size: 20PX;
+}
+
+.btn:hover
+{
+	background-color: #24a0ed;
+}
+
+
+/* Responsive styles */
+
+@media screen and (max-width: 600px) {
+  input[type="date"],
+  input[type="time"],
+  input[type="number"],
+  input[type="text"],
+  input[type="email"],
+  input[type="telephone"] {
+    font-size: 15px;
+  }
+  
+  button[type="submit"],[type="reset"] {
+    font-size: 20px;
+  
+  }
+
+}
